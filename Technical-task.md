@@ -19,8 +19,8 @@ After everything is done make sure to run the `make check` command and commit an
 
 1. familiarize yourself with `README.md` file and the architecture description briefly
 1. inside `AppInitPresenter` open the login page using `AppInitNavigator` after `appInitUseCase` finishes successfully
-1. implement presentation model to disable login button if no text is provided in either username or password field
 1. enable login button when both fields are filled (use LoginViewModel and LoginPresentationModel to hold a bool `isLoginEnabled` and reference this in view)
+1. implement presentation model to disable login button if no text is provided in either username or password field
 1. call login use case to perform login operation upon clicking login button (see AppInitPresenter for reference)
 1. while login use case is working, show `CircularProgressIndicator` in place of login button. (see AppInitPage for reference)
 1. if the user logged in successfully, show success dialog using `AlertDialogRoute`
