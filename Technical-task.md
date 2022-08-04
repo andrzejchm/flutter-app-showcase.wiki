@@ -6,6 +6,14 @@ This repository holds a minimal example of the flutter app using model-view-pres
 
 The `auth` feature contains a `login_page` inside of it that is currently not being shown anywhere and is just a vanilla page/model/presenter structure without any implementation. Your job is to do the following:
 
+🔴**NOTE**: Make sure to install [fvm](https://fvm.app/) and run `fvm install` to use the proper flutter version for this project!
+After everything is done make sure to run the `make check` command and commit any formatting or test image changes it adds
+
+## Criteria
+
+1. please fork this repo to your own space and complete the task there on a separate, feature branch.
+2. when done, issue a pull request to your own repo and send the link to the pull request in your own repo. **NOTE**: do not open pull request to the upstream repository (`andrzejchm/flutter-app-showcase`)
+
 ## Task
 
 1. familiarize yourself with `README.md` file and the architecture description briefly
@@ -18,12 +26,5 @@ The `auth` feature contains a `login_page` inside of it that is currently not be
 7. if the user logged in successfully, show success dialog using `AlertDialogRoute`
 8. if login fails, show error dialog using `ErrorDialogRoute`
 
-🔴**NOTE**: Make sure to install [fvm](https://fvm.app/) and run `fvm install` to use the proper flutter version for this project!
-After everything is done make sure to run the `make check` command and commit any formatting or test image changes it adds
-
-## Criteria
-
-1. please fork this repo to your own space and complete the task there on a separate, feature branch.
-2. when done, issue a pull request to your own repo and send the link to the pull request in your own repo. **NOTE**: do not open pull request to the upstream repository (andrzejchm/flutter-app-showcase)
 
 
