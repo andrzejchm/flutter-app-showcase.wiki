@@ -1,8 +1,8 @@
 ## Short description
 This repository holds a minimal example of the flutter app using model-view-presenter and clean-architecture principles. The app is divided by features, currently there are two:
 
-`app_init` - used on app start to display splash and initialize app's state
-`auth` - showing auth-related screens like login
+- `app_init` - used on app start to display splash and initialize app's state
+- `auth` - showing auth-related screens like login
 
 The `auth` feature contains a `login_page` inside of it that is currently not being shown anywhere and is just a vanilla page/model/presenter structure without any implementation. Your job is to do the following:
 
