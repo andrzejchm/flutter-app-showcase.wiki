@@ -4,7 +4,7 @@ This repository holds a minimal example of the flutter app using model-view-pres
 - `app_init` - used on app start to display splash and initialize app's state
 - `auth` - showing auth-related screens like login
 
-The `auth` feature contains a `login_page` inside of it that is currently not being shown anywhere and is just a vanilla page/model/presenter structure without any implementation. Your job is described below in the [Task](#task) paragraph below
+The `auth` feature contains a `login_page` inside of it that is currently not being shown anywhere and is just a vanilla page/model/presenter structure without any implementation. Your job is described in the [Task](#task) paragraph below
 
 🔴**NOTE**: Make sure to install [fvm](https://fvm.app/) and run `fvm install` to use the proper flutter version for this project!
 After everything is done make sure to run the `make check` command and commit any formatting or test image changes it adds
