@@ -13,7 +13,6 @@ After everything is done make sure to run the `make check` command and commit an
 
 1. please fork this repo to your own space and complete the task there on a separate, feature branch.
 1. when done, issue a pull request to your own repo and send the link to the pull request in your own repo. **NOTE**: do not open pull request to the upstream repository (`andrzejchm/flutter-app-showcase`)
-1. ask as many questions as you want, you can reach me trough email :)
 
 ## Task
 
